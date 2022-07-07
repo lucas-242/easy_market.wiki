@@ -1,4 +1,4 @@
-#Easy Grocery
+# Easy Grocery
 
 The app consists in creating, editing, and sharing lists by users in real time.
 
@@ -9,7 +9,10 @@ Features - version 1.0
 - [ ] Sign up with google
 - [ ] Create, edit and delete lists
 - [ ] Create, edit and delete list items
-- [ ] Share and unshare lists with other users;
+- [ ] Share and unshare lists with other users
+- [ ] Internationalization
+- [ ] Ads
+- [ ] Configure CI and CD
 
 Future features
 

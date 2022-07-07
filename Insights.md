@@ -1,4 +1,4 @@
-Insights lists by page.
+Insights listed by pages.
 
 ### Lists details
 

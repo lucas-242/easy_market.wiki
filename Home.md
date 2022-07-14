@@ -1,6 +1,6 @@
 # Easy Grocery
 
-The app consists in creating, editing, and sharing lists by users in real time.
+The app consists in creating, editing, and sharing grocery lists by users in real time.
 
 Features - version 1.0
 

@@ -4,8 +4,8 @@ The app consists in creating, editing, and sharing grocery lists by users in rea
 
 Features - version 1.0
 
-- [ x ] Sign up with email and password
-- [ x ] Sign in with email and password
+- [x] Sign up with email and password
+- [x] Sign in with email and password
 - [ ] Create, edit and delete lists
 - [ ] Create, edit and delete list items
 - [ ] Share and unshare lists with other users

@@ -1,4 +1,4 @@
-# Easy Grocery
+# Easy Market
 
 The app consists in creating, editing, and sharing grocery lists by users in real time.
 

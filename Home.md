@@ -6,8 +6,8 @@ Features - version 1.0
 
 - [x] Sign up with email and password
 - [x] Sign in with email and password
-- [ ] Create, edit and delete lists
-- [ ] Create, edit and delete list items
+- [x] Create, edit and delete lists
+- [x] Create, edit and delete list items
 - [ ] Share and unshare lists with other users
 - [ ] Internationalization
 - [ ] Ads

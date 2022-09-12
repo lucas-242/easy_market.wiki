@@ -21,6 +21,7 @@ Future features
 - [ ] Sign in with cellphone code
 - [ ] Sign in with twitter
 - [ ] Sign in with apple id
+- [ ] Send email when add person to list
 - [ ] Support to offline lists
 - [ ] Support to offline shared lists
 - [ ] Permission level for shared lists between users

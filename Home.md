@@ -8,8 +8,8 @@ Features - version 1.0
 - [x] Sign in with email and password
 - [x] Create, edit and delete lists
 - [x] Create, edit and delete list items
-- [ ] Share and unshare lists with other users
-- [ ] Internationalization
+- [x] Share and unshare lists with other users
+- [x] Internationalization
 - [ ] Ads
 - [ ] Configure CI and CD
 
